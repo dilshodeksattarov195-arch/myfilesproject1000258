@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingcave",
+        "uuid": 1704090,
+        "checksum": "2n6df3"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
